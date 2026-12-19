@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "active=false": {
+   "model": "dl47sfarmers:sprinkler"
+  },
+  "active=true": {
+   "model": "dl47sfarmers:sprinkler"
+  },
+  "inventory": {
+   "model": "dl47sfarmers:sprinkler"
+  }
+ }
+}

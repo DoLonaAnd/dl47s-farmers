@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "dl47sfarmers",
+    "name": "DL47s Farmers",
+    "description": "トラクター、畑の設備、新しい作物、畜産、バイオ燃料を追加する農業MOD",
+    "version": "1.0.1",
+    "mcversion": "1.7.10",
+    "authorList": [
+      "DL47"
+    ],
+    "credits": "",
+    "url": "",
+    "dependencies": []
+  }
+]

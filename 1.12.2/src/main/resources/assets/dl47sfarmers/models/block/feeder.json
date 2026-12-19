@@ -1,0 +1,8 @@
+{
+ "parent": "block/cube_bottom_top",
+ "textures": {
+  "top": "dl47sfarmers:blocks/feeder_top",
+  "bottom": "dl47sfarmers:blocks/feeder_side",
+  "side": "dl47sfarmers:blocks/feeder_side"
+ }
+}

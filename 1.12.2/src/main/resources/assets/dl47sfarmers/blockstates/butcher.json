@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "normal": {
+   "model": "dl47sfarmers:butcher"
+  },
+  "inventory": {
+   "model": "dl47sfarmers:butcher"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "block/cross",
+ "textures": {
+  "cross": "dl47sfarmers:blocks/scarecrow"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "block/crop",
+ "textures": {
+  "crop": "dl47sfarmers:blocks/rice_stage_2"
+ }
+}

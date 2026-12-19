@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "normal": {
+   "model": "dl47sfarmers:fuel_station"
+  },
+  "inventory": {
+   "model": "dl47sfarmers:fuel_station"
+  }
+ }
+}

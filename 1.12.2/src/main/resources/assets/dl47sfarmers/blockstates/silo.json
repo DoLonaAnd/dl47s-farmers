@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "normal": {
+   "model": "dl47sfarmers:silo"
+  },
+  "inventory": {
+   "model": "dl47sfarmers:silo"
+  }
+ }
+}

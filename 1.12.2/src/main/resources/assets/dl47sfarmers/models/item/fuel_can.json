@@ -1,0 +1,14 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "dl47sfarmers:items/can_empty"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "dl47sfarmers:filled": 1
+   },
+   "model": "dl47sfarmers:item/fuel_can_filled"
+  }
+ ]
+}
